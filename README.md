@@ -10,7 +10,7 @@ Projeto desenvolvido durante a Imersão Engenharia de Dados com IA da Alura. O o
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-<br>
+<br> 
 
 ## Tecnologias Utilizadas
 * Databricks (Processamento em nuvem e notebooks)
